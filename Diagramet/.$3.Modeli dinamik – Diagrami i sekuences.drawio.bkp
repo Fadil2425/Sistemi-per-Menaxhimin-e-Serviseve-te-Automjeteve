@@ -1,0 +1,222 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="6288U_5Mp0fdJex4fa6E">
+    <mxGraphModel dx="2020" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Klienti" vertex="1">
+          <mxGeometry height="1512" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Mekaniku" vertex="1">
+          <mxGeometry height="1512" width="35" x="220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Presentation Reservations" vertex="1">
+          <mxGeometry height="1512" width="201" x="420" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Business Reservations" vertex="1">
+          <mxGeometry height="1512" width="173" x="671" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Data Reservations" vertex="1">
+          <mxGeometry height="1512" width="150" x="894" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Business Repairs" vertex="1">
+          <mxGeometry height="1512" width="150" x="1094" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Business Parts" vertex="1">
+          <mxGeometry height="1512" width="150" x="1294" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Data Parts" vertex="1">
+          <mxGeometry height="1512" width="150" x="1583" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Business Billing" vertex="1">
+          <mxGeometry height="1512" width="150" x="1783" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Data Billing" vertex="1">
+          <mxGeometry height="1512" width="150" x="1983" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-11" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-3" value="Kërkon termin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="316" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-12" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-4" value="caktoTermin()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="648" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-13" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-5" value="Ruaj terminin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="872" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-14" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-4" value="Konfirmim">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="875" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-15" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-3" value="Termini u konfirmua">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="651" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-16" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-1" value="Konfirmimi i terminit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="319" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-17" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="Regjistron diagnostikimin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-18" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-4" value="merrDetajetEPranimit()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="975" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-19" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="Të dhënat e automjetit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="972" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-20" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="Nis riparimin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-21" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-7" value="rezervoPjese()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1278" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-22" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-8" value="Kontrollo dhe përditëso stokun">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1522" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-23" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-8" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-7" value="Rezultati i rezervimit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1525" y="751" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-24" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="Pjesa u rezervua">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1281" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-25" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-2" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="Përfundon riparimin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-26" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-6" value="merrPermbledhjenRiparimit()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1525" y="907" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-27" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-9" value="Kostoja e punës">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1522" y="959" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-28" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-7" value="merrKostonEPjeseve()">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1625" y="1011" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-29" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-9" value="Kostoja e pjesëve">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1622" y="1063" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-30" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-10" value="Ruaj faturën">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1967" y="1115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-31" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-9" value="Fatura u krijua">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1970" y="1167" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-32" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-1" value="Paraqitet fatura">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="988" y="1219" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-33" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-9" value="Kryen pagesën">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="985" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-34" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-10" value="Regjistro pagesën">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1967" y="1323" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-35" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-9" value="Pagesa u ruajt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1970" y="1375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-36" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-1" value="Konfirmimi i pagesës">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="988" y="1427" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

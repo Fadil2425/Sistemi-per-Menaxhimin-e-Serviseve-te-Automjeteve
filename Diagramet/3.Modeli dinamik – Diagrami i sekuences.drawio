@@ -1,0 +1,86 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="6288U_5Mp0fdJex4fa6E">
+    <mxGraphModel dx="1178" dy="701" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-37" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Mekaniku" vertex="1">
+          <mxGeometry height="658" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-38" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Moduli i Riparimeve" vertex="1">
+          <mxGeometry height="658" width="161" x="226" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-39" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Moduli i Pjeseve Rezerve" vertex="1">
+          <mxGeometry height="658" width="194" x="505" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-40" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Moduli i Faturimit" vertex="1">
+          <mxGeometry height="658" width="150" x="769" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-41" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-37" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-38" value="Regjistron riparimin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-42" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-38" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-39" value="Kerkon pjeset e nevojshme">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="463" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-43" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-39" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-38" value="Konfirmon pjeset ne dispozicion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="466" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-44" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-37" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-38" value="Perfundon riparimin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="209" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-45" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-38" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-40" value="Dergon te dhenat e riparimit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="584" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-46" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-40" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-39" value="Kerkon koston e pjeseve">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-47" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-39" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-40" value="Kthen koston e pjeseve">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="732" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-48" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-40" style="curved=1;endArrow=block;rounded=0;" target="RWNpNf77iXy3oTeS9GuL-40" value="Llogarit shumen totale">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="491" />
+              <mxPoint x="895" y="521" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RWNpNf77iXy3oTeS9GuL-49" edge="1" parent="1" source="RWNpNf77iXy3oTeS9GuL-40" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RWNpNf77iXy3oTeS9GuL-37" value="Paraqet faturën">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="481" y="573" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
