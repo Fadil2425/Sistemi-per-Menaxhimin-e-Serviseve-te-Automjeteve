@@ -10,6 +10,9 @@ import com.servisautomjeteve.business.repairs.Riparimi;
 import com.servisautomjeteve.business.repairs.RepairService;
 import com.servisautomjeteve.business.repairs.Exception1;
 
+import com.servisautomjeteve.business.reservations.Termini;
+import com.servisautomjeteve.business.reservations.ReservationService;
+
 public class RepairController {
 
     private final RepairService repairService;
@@ -117,7 +120,10 @@ public class RepairController {
 
         Riparimi riparimi = new Riparimi(id, pershkrimi);
 
-        repairService.krijoRiparim(riparimi);
+        System.out.print("Shkruaj ID e terminit: ");
+        int idTermini = Integer.parseInt(scanner.nextLine());
+
+        repairService.krijoRiparim(riparimi, idTermini);
 
         System.out.println("Riparimi u krijua me sukses!");
     }

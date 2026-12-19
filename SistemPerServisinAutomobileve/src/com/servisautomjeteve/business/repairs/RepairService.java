@@ -8,17 +8,23 @@ import com.servisautomjeteve.data.repairs.DiagnostikimiRepository;
 import com.servisautomjeteve.data.repairs.RiparimiRepository;
 import com.servisautomjeteve.business.repairs.Exception1;
 
+import com.servisautomjeteve.business.reservations.ReservationService;
+import com.servisautomjeteve.business.reservations.Termini;
+
 public class RepairService {
 
     private final MekanikuRepository mekanikuRepository;
     private final DiagnostikimiRepository diagnostikimiRepository;
     private final RiparimiRepository riparimiRepository;
 
-    public RepairService(MekanikuRepository mekanikuRepository,DiagnostikimiRepository diagnostikimiRepository,RiparimiRepository riparimiRepository) {
+    private final ReservationService reservationService;
+
+    public RepairService(MekanikuRepository mekanikuRepository,DiagnostikimiRepository diagnostikimiRepository,RiparimiRepository riparimiRepository, ReservationService reservationService) {
 
         this.mekanikuRepository = mekanikuRepository;
         this.diagnostikimiRepository = diagnostikimiRepository;
         this.riparimiRepository = riparimiRepository;
+        this.reservationService = reservationService;
     }
 
     public void regjistroMekanikun(Mekaniku mekaniku) {
@@ -29,10 +35,14 @@ public class RepairService {
         mekanikuRepository.ruaj(mekaniku);
     }
 
-    public void krijoRiparim(Riparimi riparimi) {
+    public void krijoRiparim(Riparimi riparimi, int idTermini) {
         if (riparimi == null) {
             throw new Exception1("Riparimi nuk eshte valid.");
         }
+
+        kontrolloTermininPerRiparim(idTermini);
+
+        riparimi.setIdTermini(idTermini);
 
         riparimiRepository.ruaj(riparimi);
     }
@@ -87,8 +97,7 @@ public class RepairService {
         riparimi.nisRiparimin(idMekanikut);
     }
 
-    public void perfundoRiparimin(
-            int idRiparimit, double kostoPunes) {
+    public void perfundoRiparimin(int idRiparimit, double kostoPunes) {
 
         Riparimi riparimi = riparimiRepository.gjejNgaId(idRiparimit);
 
@@ -135,4 +144,16 @@ public class RepairService {
 
         return riparimi;
     }
+
+    public Termini kontrolloTermininPerRiparim(int idTermini) {
+
+    Termini termini = reservationService.merrDetajetEPranimit(idTermini);
+
+    if (termini == null) {
+        throw new Exception1("Termini nuk ekziston ose automjeti nuk eshte pranuar."
+        );
+    }
+
+    return termini;
+}
 }

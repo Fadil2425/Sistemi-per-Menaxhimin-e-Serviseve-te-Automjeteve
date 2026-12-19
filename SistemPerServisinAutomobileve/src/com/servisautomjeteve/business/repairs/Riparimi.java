@@ -8,6 +8,7 @@ public class Riparimi {
     private int idRiparimit;
     private int idDiagnostikimit;
     private int idMekanikut;
+    private int idTermini;
 
     private LocalDate dataFillimit;
     private LocalDate dataPerfundimit;
@@ -111,5 +112,18 @@ public class Riparimi {
 
     public double getKostoPunes() {
         return kostoPunes;
+    }
+
+    public int getIdTerminit() {
+        return idTermini;
+    }
+    
+    public void setIdTermini(int idTermini) {
+        if (idTermini <= 0) {
+            throw new Exception1("ID e terminit nuk eshte valide."
+            );
+        }
+
+        this.idTermini = idTermini;
     }
 }
