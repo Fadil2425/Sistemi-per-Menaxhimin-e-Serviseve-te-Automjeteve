@@ -14,6 +14,11 @@ import com.servisautomjeteve.data.repairs.RiparimiRepository;
 import com.servisautomjeteve.business.repairs.RepairService;
 import com.servisautomjeteve.presentation.repairs.RepairController;
 
+import com.servisautomjeteve.data.parts.PjesaRepository;
+import com.servisautomjeteve.data.parts.PjesaERiparimitRepository;
+import com.servisautomjeteve.business.parts.PartService;
+import com.servisautomjeteve.presentation.parts.PartController;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -22,41 +27,79 @@ public class Main {
 
         // MODULI 1 - RESERVATIONS
 
-        KlientiRepository klientiRepository = new KlientiRepository();
+        KlientiRepository klientiRepository =
+            new KlientiRepository();
 
-        AutomjetiRepository automjetiRepository = new AutomjetiRepository();
+        AutomjetiRepository automjetiRepository =
+            new AutomjetiRepository();
 
-        TerminiRepository terminiRepository = new TerminiRepository();
+        TerminiRepository terminiRepository =
+            new TerminiRepository();
 
-        ReservationService reservationService = new ReservationService(klientiRepository, automjetiRepository, terminiRepository);
+        ReservationService reservationService =
+            new ReservationService(
+                klientiRepository,
+                automjetiRepository,
+                terminiRepository
+            );
 
-        ReservationController reservationController = new ReservationController(reservationService, scanner);
+        ReservationController reservationController =
+            new ReservationController(reservationService, scanner);
 
         // MODULI 2 - REPAIRS
 
-        MekanikuRepository mekanikuRepository = new MekanikuRepository();
+        MekanikuRepository mekanikuRepository =
+            new MekanikuRepository();
 
-        DiagnostikimiRepository diagnostikimiRepository = new DiagnostikimiRepository();
+        DiagnostikimiRepository diagnostikimiRepository =
+            new DiagnostikimiRepository();
 
-        RiparimiRepository riparimiRepository = new RiparimiRepository();
+        RiparimiRepository riparimiRepository =
+            new RiparimiRepository();
 
-        RepairService repairService = new RepairService(mekanikuRepository, diagnostikimiRepository,
-                        riparimiRepository, reservationService);
+        RepairService repairService =
+            new RepairService(
+                mekanikuRepository,
+                diagnostikimiRepository,
+                riparimiRepository,
+                reservationService
+            );
 
-        RepairController repairController = new RepairController(repairService, scanner);
+        RepairController repairController =
+            new RepairController(repairService, scanner);
 
-       int zgjedhja;
+        // MODULI 3 - SPARE PARTS
+
+        PjesaRepository pjesaRepository =
+            new PjesaRepository();
+
+        PjesaERiparimitRepository pjesaERiparimitRepository =
+            new PjesaERiparimitRepository();
+
+        PartService partService = new PartService(
+            pjesaRepository,
+            pjesaERiparimitRepository,
+            id -> riparimiRepository.gjejNgaId(id) != null
+        );
+
+        PartController partController =
+            new PartController(partService, scanner);
+
+        int zgjedhja;
 
         do {
+
             System.out.println("\n================================");
             System.out.println(" SISTEMI PER SERVISIN E AUTOMJETEVE");
             System.out.println("================================");
             System.out.println("1. Rezervimet dhe pranimi i automjetit");
             System.out.println("2. Diagnostikimi dhe riparimi");
+            System.out.println("3. Menaxhimi i pjeseve rezerve");
             System.out.println("0. Dil nga programi");
             System.out.print("Zgjedhja juaj: ");
 
             try {
+
                 zgjedhja = Integer.parseInt(scanner.nextLine());
 
                 switch (zgjedhja) {
@@ -69,6 +112,10 @@ public class Main {
                         repairController.shfaqMenu();
                         break;
 
+                    case 3:
+                        partController.shfaqMenu();
+                        break;
+
                     case 0:
                         System.out.println("Programi u mbyll.");
                         break;
@@ -78,8 +125,12 @@ public class Main {
                 }
 
             } catch (NumberFormatException e) {
+
                 zgjedhja = -1;
-                System.out.println("Ju lutem shkruani nje numer!");
+
+                System.out.println(
+                    "Ju lutem shkruani nje numer!"
+                );
             }
 
         } while (zgjedhja != 0);
