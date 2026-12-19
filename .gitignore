@@ -1,0 +1,5 @@
+# Compiled Java files
+*.class
+
+# Build output
+bin/
