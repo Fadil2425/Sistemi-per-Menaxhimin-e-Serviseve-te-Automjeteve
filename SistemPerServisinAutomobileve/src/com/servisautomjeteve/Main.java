@@ -19,6 +19,11 @@ import com.servisautomjeteve.data.parts.PjesaERiparimitRepository;
 import com.servisautomjeteve.business.parts.PartService;
 import com.servisautomjeteve.presentation.parts.PartController;
 
+import com.servisautomjeteve.data.billing.FaturaRepository;
+import com.servisautomjeteve.data.billing.PagesaRepository;
+import com.servisautomjeteve.business.billing.BillingService;
+import com.servisautomjeteve.presentation.billing.BillingController;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -67,6 +72,21 @@ public class Main {
         PartController partController =
             new PartController(partService, scanner);
 
+        // MODULI 4 - BILLING
+
+        FaturaRepository faturaRepository = new FaturaRepository();
+        PagesaRepository pagesaRepository = new PagesaRepository();
+
+        BillingService billingService = new BillingService(
+                faturaRepository,
+                pagesaRepository,
+                repairService,
+                partService
+        );
+
+        BillingController billingController =
+        new BillingController(billingService, scanner);
+
         int zgjedhja;
 
         do {
@@ -77,6 +97,7 @@ public class Main {
             System.out.println("1. Rezervimet dhe pranimi i automjetit");
             System.out.println("2. Diagnostikimi dhe riparimi");
             System.out.println("3. Menaxhimi i pjeseve rezerve");
+            System.out.println("4. Faturimi dhe Pagesat");
             System.out.println("0. Dil nga programi");
             System.out.print("Zgjedhja juaj: ");
 
@@ -96,6 +117,10 @@ public class Main {
 
                     case 3:
                         partController.shfaqMenu();
+                        break;
+
+                    case 4:
+                        billingController.shfaqMenu();
                         break;
 
                     case 0:

@@ -1,4 +1,4 @@
-package com.servisautomjeteve.billing;
+package com.servisautomjeteve.business.billing;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -6,11 +6,12 @@ import java.time.LocalDate;
 public class Pagesa {
 
     private int idPageses;
+    private int idFatures;
     private LocalDate dataPageses;
     private BigDecimal shuma;
     private MenyraPageses menyraPageses;
 
-    public Pagesa(int idPageses, BigDecimal shuma,
+    public Pagesa(int idPageses, int idFatures,BigDecimal shuma,
                   MenyraPageses menyraPageses) {
 
         if (shuma == null || shuma.compareTo(BigDecimal.ZERO) <= 0) {
@@ -24,6 +25,7 @@ public class Pagesa {
         }
 
         this.idPageses = idPageses;
+        this.idFatures = idFatures;
         this.dataPageses = LocalDate.now();
         this.shuma = shuma;
         this.menyraPageses = menyraPageses;
@@ -31,6 +33,10 @@ public class Pagesa {
 
     public int getIdPageses() {
         return idPageses;
+    }
+
+    public int getIdFatures() {
+    return idFatures;
     }
 
     public LocalDate getDataPageses() {

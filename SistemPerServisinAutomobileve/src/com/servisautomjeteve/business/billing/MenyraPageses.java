@@ -1,4 +1,4 @@
-package com.servisautomjeteve.billing;
+package com.servisautomjeteve.business.billing;
 
 public enum MenyraPageses {
     PARA_TE_GATSHME,

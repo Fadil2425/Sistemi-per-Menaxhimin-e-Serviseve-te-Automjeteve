@@ -1,4 +1,4 @@
-package com.servisautomjeteve.billing;
+package com.servisautomjeteve.business.billing;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -6,16 +6,18 @@ import java.time.LocalDate;
 public class Fatura {
 
     private int idFatures;
+    private int idRiparimit;
     private LocalDate dataLeshimit;
     private BigDecimal totali;
     private StatusiFatures statusi;
 
-    public Fatura(int idFatures, BigDecimal totali) {
+        public Fatura(int idFatures,int idRiparimit,BigDecimal totali) {
         if (totali == null || totali.compareTo(BigDecimal.ZERO) < 0) {
             throw new IllegalArgumentException("Totali nuk eshte valid.");
         }
 
         this.idFatures = idFatures;
+        this.idRiparimit = idRiparimit;
         this.dataLeshimit = LocalDate.now();
         this.totali = totali;
         this.statusi = StatusiFatures.E_KRIJUAR;
@@ -24,6 +26,10 @@ public class Fatura {
     public int getIdFatures() {
         return idFatures;
     }
+
+    public int getIdRiparimit() {
+        return idRiparimit;
+    }   
 
     public LocalDate getDataLeshimit() {
         return dataLeshimit;

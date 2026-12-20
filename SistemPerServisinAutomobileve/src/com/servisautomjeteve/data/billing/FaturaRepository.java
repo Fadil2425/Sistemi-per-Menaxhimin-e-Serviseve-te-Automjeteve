@@ -1,6 +1,6 @@
 package com.servisautomjeteve.data.billing;
 
-import com.servisautomjeteve.billing.Fatura;
+import com.servisautomjeteve.business.billing.Fatura;
 
 import java.util.ArrayList;
 import java.util.HashMap;

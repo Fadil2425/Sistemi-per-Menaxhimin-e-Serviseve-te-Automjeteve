@@ -1,11 +1,15 @@
 package com.servisautomjeteve.business.billing;
 
-import com.servisautomjeteve.billing.Fatura;
-import com.servisautomjeteve.billing.Pagesa;
-import com.servisautomjeteve.billing.StatusiFatures;
-import com.servisautomjeteve.billing.MenyraPageses;
+import com.servisautomjeteve.business.billing.Fatura;
+import com.servisautomjeteve.business.billing.Pagesa;
+import com.servisautomjeteve.business.billing.StatusiFatures;
+import com.servisautomjeteve.business.billing.MenyraPageses;
 import com.servisautomjeteve.data.billing.FaturaRepository;
 import com.servisautomjeteve.data.billing.PagesaRepository;
+
+import com.servisautomjeteve.business.parts.PartService;
+import com.servisautomjeteve.business.repairs.RepairService;
+import com.servisautomjeteve.business.repairs.Riparimi;
 
 import java.math.BigDecimal;
 import java.util.Arrays;
@@ -16,19 +20,26 @@ public class BillingService {
     private final FaturaRepository faturaRepository;
     private final PagesaRepository pagesaRepository;
 
+    private final RepairService repairService;
+    private final PartService partService;
+
     private final List<PaymentStrategy> paymentStrategies =
             Arrays.asList(
                     new CashPaymentStrategy(),
                     new BankTransferPaymentStrategy()
             );
 
-    public BillingService(
-            FaturaRepository faturaRepository,
-            PagesaRepository pagesaRepository) {
+        public BillingService(
+                FaturaRepository faturaRepository,
+                PagesaRepository pagesaRepository,
+                RepairService repairService,
+                PartService partService) {
 
         this.faturaRepository = faturaRepository;
         this.pagesaRepository = pagesaRepository;
-    }
+        this.repairService = repairService;
+        this.partService = partService;
+        }
 
     public BigDecimal llogaritTotalin(
             BigDecimal kostoPunes,
@@ -44,26 +55,50 @@ public class BillingService {
         return kostoPunes.add(kostoPjeseve);
     }
 
-    public Fatura krijoFature(
-            int idFatures,
-            BigDecimal kostoPunes,
-            BigDecimal kostoPjeseve) {
+    public Fatura krijoFature(int idFatures, int idRiparimit) {
 
-        if (idFatures <= 0 || faturaRepository.existsById(idFatures)) {
-            throw new IllegalArgumentException(
-                    "ID e fatures eshte e pavlefshme ose ekziston.");
-        }
+    if (idFatures <= 0 || faturaRepository.existsById(idFatures)) {
+        throw new IllegalArgumentException(
+                "ID e fatures eshte e pavlefshme ose ekziston.");
+    }
+
+    boolean ekzistonFature = faturaRepository.findAll()
+            .stream()
+            .anyMatch(f -> f.getIdRiparimit() == idRiparimit);
+
+    if (ekzistonFature) {
+        throw new IllegalArgumentException(
+                "Ky riparim e ka tashme nje fature.");
+    }
+
+    try {
+        Riparimi riparimi =
+                repairService.merrPermbledhjenRiparimit(idRiparimit);
+
+        BigDecimal kostoPunes =
+                BigDecimal.valueOf(riparimi.getKostoPunes());
+
+        BigDecimal kostoPjeseve =
+                partService.merrKostonEPjeseve(idRiparimit);
 
         BigDecimal totali =
                 llogaritTotalin(kostoPunes, kostoPjeseve);
 
-        Fatura fatura = new Fatura(idFatures, totali);
+        Fatura fatura =
+                new Fatura(idFatures, idRiparimit, totali);
+
         fatura.ndryshoStatusin(StatusiFatures.E_PAPAGUAR);
 
         faturaRepository.save(fatura);
 
         return fatura;
+
+    } catch (Exception e) {
+        throw new IllegalArgumentException(
+                "Nuk mund te krijohet fatura. Kontrollo statusin e riparimit.",
+                e);
     }
+}
 
     public String regjistroPagesen(
             int idPageses,

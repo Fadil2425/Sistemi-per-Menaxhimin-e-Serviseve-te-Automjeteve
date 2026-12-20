@@ -1,6 +1,6 @@
 package com.servisautomjeteve.data.billing;
 
-import com.servisautomjeteve.billing.Pagesa;
+import com.servisautomjeteve.business.billing.Pagesa;
 
 import java.util.ArrayList;
 import java.util.HashMap;

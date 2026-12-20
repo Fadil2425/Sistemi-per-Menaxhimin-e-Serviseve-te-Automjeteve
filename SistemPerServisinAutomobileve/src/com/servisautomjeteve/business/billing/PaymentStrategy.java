@@ -1,6 +1,6 @@
 package com.servisautomjeteve.business.billing;
 
-import com.servisautomjeteve.billing.MenyraPageses;
+import com.servisautomjeteve.business.billing.MenyraPageses;
 import java.math.BigDecimal;
 
 public interface PaymentStrategy {
