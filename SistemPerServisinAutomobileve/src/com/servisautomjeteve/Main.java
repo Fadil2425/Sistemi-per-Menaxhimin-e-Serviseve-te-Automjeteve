@@ -27,43 +27,25 @@ public class Main {
 
         // MODULI 1 - RESERVATIONS
 
-        KlientiRepository klientiRepository =
-            new KlientiRepository();
+        KlientiRepository klientiRepository = new KlientiRepository();
 
-        AutomjetiRepository automjetiRepository =
-            new AutomjetiRepository();
+        AutomjetiRepository automjetiRepository = new AutomjetiRepository();
 
-        TerminiRepository terminiRepository =
-            new TerminiRepository();
+        TerminiRepository terminiRepository = new TerminiRepository();
 
-        ReservationService reservationService =
-            new ReservationService(
-                klientiRepository,
-                automjetiRepository,
-                terminiRepository
-            );
+        ReservationService reservationService = new ReservationService(klientiRepository,automjetiRepository,terminiRepository);
 
-        ReservationController reservationController =
-            new ReservationController(reservationService, scanner);
+        ReservationController reservationController = new ReservationController(reservationService, scanner);
 
         // MODULI 2 - REPAIRS
 
-        MekanikuRepository mekanikuRepository =
-            new MekanikuRepository();
+        MekanikuRepository mekanikuRepository = new MekanikuRepository();
 
-        DiagnostikimiRepository diagnostikimiRepository =
-            new DiagnostikimiRepository();
+        DiagnostikimiRepository diagnostikimiRepository = new DiagnostikimiRepository();
 
-        RiparimiRepository riparimiRepository =
-            new RiparimiRepository();
+        RiparimiRepository riparimiRepository = new RiparimiRepository();
 
-        RepairService repairService =
-            new RepairService(
-                mekanikuRepository,
-                diagnostikimiRepository,
-                riparimiRepository,
-                reservationService
-            );
+        RepairService repairService = new RepairService(mekanikuRepository,diagnostikimiRepository,riparimiRepository,reservationService);
 
         RepairController repairController =
             new RepairController(repairService, scanner);
@@ -128,9 +110,7 @@ public class Main {
 
                 zgjedhja = -1;
 
-                System.out.println(
-                    "Ju lutem shkruani nje numer!"
-                );
+                System.out.println("Ju lutem shkruani nje numer!");
             }
 
         } while (zgjedhja != 0);
